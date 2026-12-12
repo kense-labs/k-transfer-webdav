@@ -1,0 +1,8 @@
+{
+  "scope": "PROPFIND Depth 1，读取 D 前缀的多状态响应中原始 href，以换行分隔。未解码 XML 实体和属性状态。调用方管理已连通的套接字及超时。仅本地 HTTP/1.1 模拟，要求 Content-Length，正文上限 1 MiB。无 TLS 或真实服务验证。",
+  "domain": "0 至 7 资源与数量预算，失败不返回部分结果。",
+  "mutant": [
+    "        let href = s[pos..pos + k]; n += 1; if n > limit || !safe_field(href) || contains(href, 60) { return false; }",
+    "        let href = s[pos..pos + k]; n += 1; if n >= limit || !safe_field(href) || contains(href, 60) { return false; }"
+  ]
+}
