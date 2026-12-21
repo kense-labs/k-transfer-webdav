@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `765b85cc91e9e93988417e41cc26ae79feb93fb6`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `b6aa2a3848ae176f0d42b3eeb4e376dd1e4aab35`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为PROPFIND Depth 1，读取 D 前缀的多状态响应中原始 href，以换行分隔。未解码 XML 实体和属性状态。调用方管理已连通的套接字及超时。仅本地 HTTP/1.1 模拟，要求 Content-Length，正文上限 1 MiB。无 TLS 或真实服务验证。
 - [独立判据及枚举](model.k) 生成 64 个观察值，期望为真的有 36 个，为假的有 28 个。
 - 输入边界为0 至 7 资源与数量预算，失败不返回部分结果。
